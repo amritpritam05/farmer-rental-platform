@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Farmer Auth",
+    "slug": "farmer-auth-frontend",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#2E7D32"
+    },
+    "android": {
+      "package": "com.farmerauth.app"
+    },
+    "ios": {
+      "bundleIdentifier": "com.farmerauth.app"
+    }
+  }
+}
